@@ -134,7 +134,7 @@ jobs:
 
       # workflow inputs -> IN_* overrides consumed by scripts/config.sh
       IN_KSU_VARIANT: ${{ inputs.ksu_variant }}
-      IN_KSU_REF: ${{ inputs.ksu_ref }}
+      IN_KSU_REF: ${{ github.event.inputs.ksu_ref || 'builtin' }}
       IN_KSU_HOOK_MODE: ${{ inputs.hook_mode }}
       IN_ENABLE_SUSFS: ${{ inputs.susfs }}
       IN_ENABLE_PATH_UMOUNT: ${{ inputs.path_umount }}
